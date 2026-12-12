@@ -6,3 +6,4 @@ exclude:
   - "kanal/*.mp3"
   - "kanal/*.mp4"
   - README.md
+  - insta
